@@ -1,28 +1,30 @@
 {
   "name": "bloodbank-backend",
   "version": "1.0.0",
-  "description": "Backend API for Blood Bank Management System",
+  "description": "Backend API for Blood Bank Management System with embedded SQLite",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
-    "db:import": "node scripts/import-db.js"
+    "db:seed": "node scripts/init_sqlite.js",
+    "db:reset": "node scripts/init_sqlite.js"
   },
   "keywords": [
     "blood-bank",
     "express",
-    "mysql",
+    "sqlite",
+    "better-sqlite3",
     "rest-api"
   ],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
-    "jsonwebtoken": "^9.0.2",
-    "mysql2": "^3.12.0"
+    "jsonwebtoken": "^9.0.2"
   },
   "devDependencies": {
     "nodemon": "^3.1.9"
